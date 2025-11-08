@@ -1,0 +1,31 @@
+body{
+    font-family: 'Arial', sans-serif;
+    text-align: center;
+    background-color: darkcyan;
+}
+h1{
+    margin-bottom: 30px;
+}
+p{
+    font-size: 18px;
+    margin-bottom: 30px;
+}
+input[type="text"]{
+    padding: 15px;
+    font-size: 16px;
+    border-radius: 5px;
+    border: 3px solid black;
+}
+input[type="submit"]{
+    padding: 5px 30px;
+    font-size: 16px;
+    background-color: gray;
+    color: white;
+    border: none;
+    cursor: pointer;
+    border-radius: 5px;
+    transition: 1s;
+}
+input[type="submit"]:hover{
+    background-color: darkgray;
+}
